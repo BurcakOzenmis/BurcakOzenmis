@@ -1,31 +1,39 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Burçak Özenmiş — Founder, BS Digital Teknoloji A.Ş." width="100%">
+  <img src="assets/banner.svg" alt="Burçak Özenmiş — BS Dijital Teknoloji A.Ş." width="100%">
 </div>
 
 <br>
 
-I design products, then get them built and into the market. No biometric hardware, no retainer theatre — software that a shift supervisor can hand to 40 employees on a Monday morning and have working by lunch.
+BS Digital Teknoloji A.Ş. kurucusu. İstanbul.
 
-### Now building
+İş yerinde gerçekten kullanılan yazılımlar yapıyorum: ürünü tasarlıyorum, ekiple birlikte kurdurup yayına alıyorum. Anlatması kolay, çalıştırması zor işler bunlar — bu yüzden burada iddia değil, çalışan ürün var.
 
-**[StaffInOut](https://staffinout.com)** — workforce attendance (PDKS) without biometrics.
-Employees check in by dynamic QR, static QR, PIN or web form. Managers see live activity, timesheets, overtime, leave balances and route compliance from one dashboard. Web app, native mobile app, REST API and a 118-page documented specification.
+### Şu an üzerinde çalıştığım
 
-**[BS Asistan](https://asistan.bsdijital.com.tr)** — Turkish voice assistant, sold as a service.
-Four assistant roles (secretary, customer rep, sales advisor, information desk), order → payment → provisioning → invoice → customer panel, all in one flow. Built on the Python standard library and SQLite: no framework, no external runtime.
+**[StaffInOut](https://staffinout.com)** — biyometrik veri toplamadan personel giriş-çıkış takibi (PDKS).
+Çalışan dinamik QR, sabit QR, PIN veya web formuyla giriş yapıyor; yönetici tek ekrandan canlı hareketi, puantajı, fazla mesaiyi, izin bakiyesini ve saha rota uyumunu görüyor. Web uygulaması, mobil uygulama, REST API ve 118 sayfalık ürün dokümantasyonu.
 
-### What's underneath
+**[BS Asistan](https://asistan.bsdijital.com.tr)** — Türkçe sesli asistan, hizmet olarak satılıyor.
+Dört asistan rolü (sekreter, müşteri temsilcisi, satış danışmanı, bilgi asistanı); sipariş → ödeme → otomatik kurulum → fatura → müşteri paneli zinciri tek akışta. Python standart kütüphanesi ve SQLite üzerine kurulu: çatı yok, dış çalışma ortamı yok.
+
+### Altında ne var
 
 `TypeScript` · `Nuxt / Vue` · `Tailwind` · `PostgreSQL + Drizzle` · `Expo / React Native` · `Docker` · `Python` · `ElevenLabs` · `PayTR`
 
-Multi-tenant by design, UTC in the database, org-local time in every response, Docker on a single VPS because a small team should be able to hold its own stack in its head.
+Çok kiracılı (multi-tenant) yapı, veritabanında UTC, her yanıtta kurumun kendi saat dilimi, tek sunucuda Docker — küçük bir ekibin gece 02:00'de kafasında tutabileceği kadar sade bir kurulum.
 
-### Where the code lives
+### Buradaki public repolar
 
-Most of my work is in **private repositories** — it is a commercial product with customer data, not a portfolio exercise. The contribution graph is the honest record; the public repos are the parts that are safe to show.
+- **[staffinout-showcase](https://github.com/StaffInOut/staffinout-showcase)** — StaffInOut vaka çalışması: mimari, tasarım kararları, ekranlar
+- **[bs-asistan-showcase](https://github.com/BurcakOzenmis/bs-asistan-showcase)** — sipariş'ten faturaya giden satış zinciri
+- **[docs](https://github.com/StaffInOut/docs)** — ürün dokümantasyonu ve REST API referansı
 
-### Elsewhere
+### Kod nerede
 
-[staffinout.com](https://staffinout.com) · [BSDijital](https://bsdijital.com.tr) · info@bsdijital.com.tr
+İşin çoğu **özel (private) repolarda**: ticari ürün ve müşteri verisi var, portfolyo vitrini değil. Buradaki public repolar gösterilebilir kısımlar. En dürüst kayıt katkı grafiği.
 
-<sub>İstanbul, Türkiye · BS Digital Teknoloji A.Ş.</sub>
+### Bağlantılar
+
+[staffinout.com](https://staffinout.com) · [bsdijital.com.tr](https://bsdijital.com.tr) · info@bsdijital.com.tr
+
+<sub>İstanbul, Türkiye · BS Dijital Teknoloji A.Ş. — also in English on request.</sub>
