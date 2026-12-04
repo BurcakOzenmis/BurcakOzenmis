@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Burçak Özenmiş — Founder, BS Digital Teknoloji A.Ş.">
+  <defs>
+    <radialGradient id="glow" cx="16%" cy="18%" r="80%">
+      <stop offset="0" stop-color="#C9A227" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#C9A227" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#C9A227" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A227"/>
+      <stop offset="0.5" stop-color="#C9A227" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#C9A227" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.055"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="300" fill="#0B0A08"/>
+  <rect width="1280" height="300" fill="url(#glow)"/>
+  <rect width="1280" height="300" filter="url(#grain)" opacity="0.55"/>
+
+  <text x="80" y="126" fill="#F4EFE6" font-family="Georgia,'Times New Roman',serif" font-size="54" letter-spacing="0.4">Burçak Özenmiş</text>
+  <rect x="82" y="156" width="430" height="1.5" fill="url(#rule)"/>
+  <text x="80" y="198" fill="#C9A227" font-family="Helvetica,Arial,sans-serif" font-size="16.5" letter-spacing="4.4">FOUNDER · BS DİJİTAL TEKNOLOJİ A.Ş.</text>
+  <text x="80" y="236" fill="#8A8377" font-family="Helvetica,Arial,sans-serif" font-size="16" letter-spacing="0.6">Workforce software and voice assistants, built and shipped from İstanbul.</text>
+  <text x="1200" y="272" text-anchor="end" fill="#55504A" font-family="Georgia,'Times New Roman',serif" font-size="15">2017 →</text>
+</svg>
