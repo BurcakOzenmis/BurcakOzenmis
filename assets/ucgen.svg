@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="Segoe UI, -apple-system, 'Helvetica Neue', sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9A227" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#C9A227" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="620" fill="#0B0A08"/>
+  <rect x="1.5" y="1.5" width="997" height="617" fill="none" stroke="#C9A227" stroke-opacity="0.35" rx="16"/>
+  <circle cx="500" cy="345" r="310" fill="url(#glow)"/>
+
+  <polygon points="500,170 175,460 825,460" fill="none" stroke="#C9A227" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 7"/>
+
+  <text x="500" y="356" text-anchor="middle" fill="#C9A227" font-size="24" font-weight="600" letter-spacing="1">birbirini tamamlıyor</text>
+  <text x="500" y="388" text-anchor="middle" fill="#9a8f6a" font-size="15">saha · satış · muhasebe &amp; bina</text>
+
+  <circle cx="500" cy="170" r="6" fill="#C9A227"/>
+  <text x="500" y="95" text-anchor="middle" fill="#f0ead8" font-size="28" font-weight="700">StaffInOut</text>
+  <text x="500" y="120" text-anchor="middle" fill="#C9A227" font-size="16">operasyon &amp; personel</text>
+  <text x="500" y="142" text-anchor="middle" fill="#8d846b" font-size="14">QR ile giriş-çıkış · puantaj · fazla mesai</text>
+
+  <circle cx="175" cy="460" r="6" fill="#C9A227"/>
+  <text x="175" y="515" text-anchor="middle" fill="#f0ead8" font-size="28" font-weight="700">BS Asistan</text>
+  <text x="175" y="540" text-anchor="middle" fill="#C9A227" font-size="16">satış &amp; müşteri</text>
+  <text x="175" y="562" text-anchor="middle" fill="#8d846b" font-size="14">siparişten faturaya · sesli</text>
+
+  <circle cx="825" cy="460" r="6" fill="#C9A227"/>
+  <text x="825" y="515" text-anchor="middle" fill="#f0ead8" font-size="28" font-weight="700">Premium AI</text>
+  <text x="825" y="540" text-anchor="middle" fill="#C9A227" font-size="16">muhasebe &amp; bina</text>
+  <text x="825" y="562" text-anchor="middle" fill="#8d846b" font-size="14">Çetele fiş · Çözümhanem site — ortak proje</text>
+</svg>

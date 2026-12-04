@@ -8,6 +8,14 @@ BS Digital Teknoloji A.Ş. kurucusu. İstanbul.
 
 İş yerinde gerçekten kullanılan yazılımlar yapıyorum: ürünü tasarlıyorum, ekiple birlikte kurdurup yayına alıyorum. Anlatması kolay, çalıştırması zor işler bunlar — bu yüzden burada iddia değil, çalışan ürün var.
 
+<br>
+
+<div align="center">
+  <img src="assets/ucgen.svg" alt="3 ana proje — StaffInOut, BS Asistan, Premium AI" width="100%">
+</div>
+
+Üç ayrı ürün, üç cephe: **StaffInOut** operasyonu (sahada kim çalışıyor), **BS Asistan** satışı (müşteri ve sipariş), **Premium AI** kaydı (fiş + bina) tutuyor. Birbirini tamamlıyor.
+
 ### Şu an üzerinde çalıştığım
 
 **[StaffInOut](https://staffinout.com)** — biyometrik veri toplamadan personel giriş-çıkış takibi (PDKS).
